@@ -4,8 +4,13 @@ A Power BI dashboard analysing new home lending in Victoria using public ABS and
 
 ![Dashboard](Images/dashboard1.png)
 
-## Question
-What has happened to housing lending in Victoria since 2019, and what does it mean from a credit point of view?
+## Problem
+Is new home lending in Victoria shifting towards higher-risk borrowers, and is Victoria's market behaving differently from NSW?
+
+This is a question a credit risk or portfolio team asks when monitoring where risk may be building up in new lending. The dashboard looks at three signals:
+- **Borrower mix:** how the share of investor loans has changed
+- **First home buyers:** how their share in Victoria compares with NSW
+- **State comparison:** whether Victoria and NSW move together or apart
 
 ## Key credit insights
 
@@ -19,6 +24,16 @@ Owner-occupiers have always made up most new loans in Victoria, but the mix has 
 
 **3. Victoria has more first home buyers.**
 Since 2019, first home buyers have made up a larger share of owner-occupier loans in Victoria than in NSW in every quarter. The share peaked at 49% in Sep 2020 and is now 38%, compared with 32.5% in NSW. This may suggest it is easier to enter the Victorian market. However, first home buyers usually have smaller deposits and higher LVRs, and less experience managing a loan, which makes them more sensitive to rate rises. Lenders should apply clear LVR limits, check serviceability with a buffer, and use the higher of declared expenses and HEM.
+
+## Limitations
+- **Interpretation, not proof of risk:** the data shows changes in the mix of new lending. The credit points are my interpretation based on standard credit risk principles, as the data does not include loan performance.
+- **No arrears or default data:** the dashboard cannot show whether these loans are actually performing worse.
+- **No loan-level risk measures:** it does not include LVRs or debt-to-income ratios, so it cannot show whether individual loans are getting riskier.
+- **Counts, not values:** it uses the number of loans, so it does not show changes in loan size.
+
+## Next steps
+- Add APRA's quarterly property exposure data (share of new loans with high LVRs and high debt-to-income) to support the credit points with evidence.
+- Rebuild the data preparation in SQL.
 
 ## Data
 | Source | What it provides |
